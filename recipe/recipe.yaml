@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: launchdarkly-eventsource
-  version: "1.7.4"
+  version: "1.8.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/launchdarkly_eventsource-${{ version }}.tar.gz
-  sha256: 0a608da152a53bd05f5b4a2486828f21d48cd25a56986e36a8e47a8e9975e309
+  sha256: 79a2df66a4f989ea8d34a4dcfa9c7aceb8fc0b5ea2b42bfb36534a5a75e64406
 
 build:
   number: 0
